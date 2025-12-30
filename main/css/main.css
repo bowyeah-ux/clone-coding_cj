@@ -1,0 +1,309 @@
+@charset "utf-8";
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.top-inner-wrap {
+    width: 1344px;
+    margin: 0 auto;
+    padding-bottom: 120px;
+    background-color: #121212;
+}
+
+.minner {
+    width: 100%;
+    color: #fff;
+    position: relative;
+    font-family: 'SUITE Variable', sans-serif;
+}
+.inner-wrap-top {
+    width: 100%;
+    background-color: #121212;
+    height: 100%;
+    padding: 96px 0;
+}
+/* .inner-wrap-btm {
+    width: 100%;
+    background-color: #121212;
+  
+} */
+
+.title {
+    font-size: 2rem;
+    padding: 136px 0 48px;
+}
+
+.icon {
+    display: flex;
+    align-items: baseline;
+}
+
+.icon > svg {
+    margin-left: 10px;
+}
+
+
+
+.mainSlide {
+    width: 1344px;
+    height: 756px;
+}
+
+
+
+.swiper-wrapper {
+    width: 1344px;
+    height: 120px;
+    position: relative;
+    /* font-family: "Arimo", sans-serif; */
+    padding-top: 24px;
+    
+}
+
+.swiper-wrapper a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    
+}
+
+.swiper-wrapper span {
+    font-size: 46px;
+    width: 398px;
+    font-weight: 600;
+    /* padding-right: 143px; */
+}
+
+.swiper-wrapper p {
+    font-size: 17px;
+    width: calc(100% - 398px);
+    text-align: left;
+    word-break: keep-all;
+    margin: 8px 0px 0px ;
+    padding: 8px 0px 0px 24px;
+    letter-spacing: 0.225px;
+    line-height: 24px;
+}
+
+.gen-banner-wrap {
+    width: 1344px;
+    background-color: #121212;
+    margin: 0 auto;
+    display: flex;
+    padding-bottom: 120px;
+}
+
+.gen-banner-wrap .bannertext a {
+    text-decoration: none;
+    color: #fff;
+    display: block;
+    padding: 15px 35px;
+    height: 60px;
+    border: 1px solid #fff;
+    width: 159px;
+    text-align: center;
+    line-height: 24px;
+    font-weight: 700;
+    font-size: 17px;
+    margin-top: 48px;
+}
+
+.gen-banner-wrap .bannertext a:hover {
+    background-color: rgba(255,255,255,0.14);
+}
+
+.gen-banner-wrap img {
+    width: 660px;
+    height: 372px;
+}
+
+.bannertext {
+    width: 684px;
+    height: 372px;
+    padding-right: 64px;
+}
+
+.bannertext h3 {
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 0.27px;
+    line-height: 34px;
+}
+
+.bannertext h1 {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 48px;
+    letter-spacing: normal;
+}
+.bannertext p {
+    font-weight: 400;
+    font-size: 17px;
+    letter-spacing: 0.225px;
+    line-height: 24px;
+    margin-top: 16px;
+    color: #FFFFFFDE;
+}
+
+
+
+.card-section {
+    position: relative;
+    bottom: 370px;
+}
+
+
+.card-title .card-text a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 46px;
+    font-weight: bold;
+    line-height: 60px;
+    letter-spacing: 0;
+}
+
+.material-symbols-outlined {
+    font-size: 40px;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    color: #ff5a00;
+    vertical-align: middle;
+    padding-left: 5px;
+    font-weight: 500;
+}
+
+.material-symbols-outlined:hover {
+    transform: translateX(15px);
+    transition: all .3s;
+}
+
+.card-wrap .swiper-wrapper {
+    position: relative;
+    width: 2736px;
+    height: 888px;
+    box-sizing: content-box;
+    overflow: visible;
+}
+
+.card-inner {
+    width: 1344px;
+    margin: 0 auto;
+    overflow: visible;
+}
+
+.card-section .card-inner .card-wrap .swiper-slide {
+    width: 432px;
+    
+   
+}
+
+.cone {
+    background: url(../mainimages/main-card-thumb-typhoonfamily.jpg) no-repeat center/cover;
+}
+.ctwo {
+    background: url(../mainimages/main-card-thumb-chef.jpg) no-repeat center/cover;
+}
+.cthr {
+    background: url(../mainimages/main-card-thumb-boysplanet.jpg) no-repeat center/cover;
+}
+.cfou {
+    background: url(../mainimages/main-card-thumb-pops.jpg) no-repeat center/cover;
+}
+.cfiv {
+    background: url(../mainimages/main-card-thumb-stealheartclub.jpg) no-repeat center/cover;
+}
+.csix {
+    background: url(../mainimages/main-card-thumb-exchange.jpg) no-repeat center/cover;
+}
+.csev {
+    background: url(../mainimages/main-card-thumb-movie.jpg) no-repeat center/cover;
+}
+.ceig {
+    background: url(../mainimages/main-card-thumb-dearx.jpg) no-repeat center/cover;
+}
+.cnin {
+    background: url(../mainimages/main-card-thumb-perfectglow.jpg) no-repeat center/cover;
+}
+.cten {
+    background: url(../mainimages/main-card-thumb-bugonia.jpg) no-repeat center/cover;
+}
+.cele {
+    background: url(../mainimages/main-card-thumb-moulinrougethemusical.jpg) no-repeat center/cover;
+}
+.ctwe {
+    background: url(../mainimages/main-slide-thumbnail-12.jpg) no-repeat center/cover;
+}
+
+.news-title {
+    padding-bottom: 48px;
+}
+
+.news-inner .news-title a {
+    text-decoration: none;
+    color: #000;
+    font-size: 46px;
+    font-weight: bold;
+    line-height: 60px;
+    letter-spacing: 0;
+}
+.news-inner {
+    width: 1344px;
+    margin: 0 auto;
+}
+
+.newsbox1, .newsbox2, .newsbox3 {
+    width: 432px;
+    height: 366px;
+    padding: 0 12px;
+}
+.news-list a {
+    text-decoration: none;
+    color: #000;
+    padding: 0 12px;
+}
+
+
+.news-list {
+    display: flex;
+    padding-bottom: 120px;
+}
+
+.news-list p {
+    font-size: 15px;
+    color: #0000009E;
+    font-weight: bold;
+    line-height: 24px;
+}
+
+.news-list span {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 32px;
+    letter-spacing: 0;
+}
+
+.message-s {
+    width: 100%;
+    background-color: #121212;
+    height: 518px;
+    padding: 120px 0px 200px;
+}
+
+.message {
+    width: 1344px;
+    margin: 0 auto;
+    padding: 0 48px;
+}
+
+.message p, .message span {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 110%;
+}

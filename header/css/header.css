@@ -1,0 +1,158 @@
+@charset "utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrap {
+    width: 100%;
+    color: white;
+}
+
+header {
+    width: 100%;
+    background-color: #121212;
+    font-family: "Montserrat", sans-serif;
+    /* position: relative; */
+}
+
+
+
+.hinner {
+    width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    height: 72px;
+    padding-left: 48px;
+    position: relative;
+    color: #fff;
+}
+
+.hinner > a {
+    box-sizing: content-box; width: 84px; height: 48px; margin-right: 16px; padding: 8px 0px 16px;
+}
+
+a { 
+    text-decoration: none;
+    width: 5%;
+    color: #fff;
+}
+
+/* 우측 상단 링크 이동 부분 */
+.headertop {
+    height: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.topinner {
+    width: 1440px;
+    padding-top: 12px;
+}
+
+.topinner span {
+    color: #fff;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.headertop .topinner ul {
+    display: flex;
+    margin: 0 auto;
+    justify-content: flex-end;
+}
+
+.headertop .topinner ul li {
+    list-style: none;
+    padding: 0 10px;
+}
+
+.headertop .topinner ul li a {
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 16px;
+    letter-spacing: 0.01em;
+}
+
+
+/* ------ */
+
+.hinner nav {
+    width: 100%;
+    text-align: center;
+}
+
+.hinner nav > ul {
+    display: flex;
+    width: 662px;
+    height: 72px;
+    padding: 24px 0;
+    justify-content: end;
+    
+}
+
+
+
+.hinner nav ul li {
+    list-style: none;
+    color: inherit;
+    padding: 0 10px;
+    line-height: 20px;
+    letter-spacing: 0.010em;
+    
+}
+.hinner nav > ul > li > a {
+    /* line-height: 72px; */
+    width: 100%;
+    display: block;
+    /* padding: 0 24px; */
+}
+
+
+.hinner nav > ul > li > ul {
+    position: absolute;
+    left: 0;
+    top: 72px;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    background-color: #1A1A1A;
+    display: flex;
+    text-align-last: left;
+    height: 402px;
+    padding: 40px 48px;
+}
+
+
+.asubsub, .bsubsub {
+    width: 30%;
+}
+
+.asubsub {
+    position: absolute;
+    top: 100px;
+    left: 50px;
+}
+
+.asubsub ul li, .bsubsub ul li {
+    font-size: 14px;
+    padding: 10px 0;
+}
+
+.bsubsub {
+    position: absolute;
+    top: 100px;
+    left: 300px;
+}
+
+
+
+.bsubsub ul li {
+    flex-wrap: wrap;
+}
+
+.hinner nav > ul > li:hover > ul{
+    opacity: 1;
+    visibility: visible;
+}
