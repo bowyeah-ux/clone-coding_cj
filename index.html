@@ -177,24 +177,46 @@
             <div class="swiper mainslide">
               <div class="swiper-wrapper">
                 <div class="swiper-slide first">
-                  <img src="image/main-30years02.jpg" alt="30 years CJ ENM">
+                  <div class="imgbox">
+                    <img src="image/main-30years02.jpg" alt="30 years CJ ENM">
+                  </div>
                 </div>
                 <div class="swiper-slide second">
-                  <img src="image/main-drama-1.jpg" alt="폭군의 셰프">
+                  <div class="imgbox">
+
+                    <img src="image/main-drama-1.jpg" alt="폭군의 셰프">
+                  </div>
                 </div>
                 <div class="swiper-slide third">
-                  <img src="image/main-zerobaseone.jpg" alt="제로베이스원">
+                  <div class="imgbox">
+
+                    <img src="image/main-zerobaseone.jpg" alt="제로베이스원">
+                  </div>
                 </div>
                 <div class="swiper-slide fourth">
-                  <img src="image/main-movie.jpg" alt="어쩔수가 없다">
+                  <div class="imgbox">
+
+                    <img src="image/main-movie.jpg" alt="어쩔수가 없다">
+                  </div>
                 </div>
                 <div class="swiper-slide fifth">
-                  <img src="image/main-moulinrouge.jpg" alt="물랑루즈">
+                  <div class="imgbox">
+
+                    <img src="image/main-moulinrouge.jpg" alt="물랑루즈">
+                  </div>
                 </div>
                 <div class="swiper-slide sixth">
-                  <img src="image/main-drama-2.jpg" alt="드라마 2">
+                  <div class="imgbox">
+
+                    <img src="image/main-drama-2.jpg" alt="드라마 2">
+                  </div>
                 </div>
-                <div class="swiper-slide seventh"><img src="image/main-animation.jpg" alt="요괴워치 같은.. 애니">
+                <div class="swiper-slide seventh">
+                  <div class="imgbox">
+                  
+                    <img src="image/main-animation.jpg" alt="요괴워치 같은.. 애니">
+                  </div>
+                    
                 </div>
               </div>
               <div class="sw-right">
@@ -463,49 +485,6 @@
     </main>
 
 
-    <script>
-      var swiper = new Swiper(".mainslide", {
-        pagination: {
-          el: ".swiper-pagination",
-          type: "fraction",
-        },
-        navigation: {
-          nextEl: ".sw-right",
-          prevEl: ".sw-left",
-        },
-        autoplay: true,
-        delay: 3000,
-        slidesPerView: "auto",
-        spaceBetween: 20,
-        centeredSlide: true,
-        loop: true,
-        loopAdditionalSlides: 3,
-        observer: true,
-        observeParents: true,
-      });
-    </script>
-
-    <script>
-      var swiper = new Swiper(".textSlide", {
-        autoplay: true,
-        delay: 5000,
-      });
-    </script>
-
-    <script>
-      var swiper = new Swiper(".card-wrap", {
-        slidesPerView: 3,
-        grid: {
-          rows: 2,
-        },
-        spaceBetween: 30,
-        pagination: {
-          el: ".swiper-pagination",
-          clickable: true,
-        },
-      });
-    </script>
-
     <!-- footer -->
     <footer>
       <div class="finner">
@@ -605,7 +584,50 @@
 
 
 
+<script>
+      var swiper = new Swiper(".mainslide", {
+        pagination: {
+          el: ".swiper-pagination",
+          type: "fraction",
+        },
+        navigation: {
+          nextEl: ".sw-right",
+          prevEl: ".sw-left",
+          clickable: true,
+        },
+        autoplay: true,
+        delay: 3000,
+        slidesPerView: "auto",
+        spaceBetween: 20,
+        centeredSlide: true,
+        loop: true,
+        loopAdditionalSlides: 3,
+        observer: true,
+        observeParents: true,
+      });
+    </script>
 
+    <script>
+      var swiper = new Swiper(".textSlide", {
+        autoplay: true,
+        delay: 5000,
+        loop: true,
+      });
+    </script>
+
+    <script>
+      var swiper = new Swiper(".card-wrap", {
+        slidesPerView: 3,
+        grid: {
+          rows: 2,
+        },
+        spaceBetween: 30,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
 </body>
 
 </html>

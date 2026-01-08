@@ -20,6 +20,13 @@ $(function(){
         
     })
 
+    const imgSwiper = new Swiper('.mainslide',{})
+    const textSwiper = new Swiper('.textSlide',{})
+
+    imgSwiper.controller.control = textSwiper
+    textSwiper.controller.control = imgSwiper
+
+
 
 
 })

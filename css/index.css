@@ -256,10 +256,17 @@ header {
 
 .title {
     font-size: 2rem;
-    padding: 136px 0 48px;
+    padding: 256px 0 48px;
+    
 }
-
-
+.imgbox {
+    width: 90px !important;
+    height: 756px !important;
+}
+.imgbox img {
+    width: 100% !important;
+    height: 100% !important;
+}
 .main-star {
     display: flex;
     align-items: baseline;
@@ -293,18 +300,44 @@ header {
     position: relative;
     overflow: visible;
 }
+.mainslide .swiper-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+
+    display: flex;
+    box-sizing: content-box;
+}
 
 
+
+.mainslide .swiper-slide img {
+    width: 100%;
+    object-fit: cover;
+    
+}
 .mainslide .swiper-slide {
-    width: 80px;
-    transition: all 0.5s ease;
+    flex-shrink: 0;
     opacity: 0.5;
     filter: grayscale(100%);
+    
+    width: 90px !important;
+    position: relative;
+    transition: all 0.5s ease;
+  
 }
+/* -- */
+
+
 .mainslide .swiper-slide-active {
-    width: 1344px;
+    width: 1340px !important;
     opacity: 1;
     filter: grayscale(0%);
+}
+.mainslide .swiper-slide-active img {
+    width: 100%;
+    object-fit: cover;
 }
 .swiper-slide img {
     width: 100%;
@@ -314,6 +347,8 @@ header {
     left: 50%;
     transform: translateX(-50%);
 }
+
+
 .mainslide .sw-right {
     width: 48px;
     height: 48px;
@@ -344,7 +379,20 @@ header {
 .mainslide .sw-left:hover {
     background-color: #000000de;
 }
+.swiper-pagination-fraction {
+    background-color: #0000009E;
+   padding: 4px 16px;
+    height: 16px;
+    border-radius: 16px;
+    width: 74px;
+    height: 32px;
+    display: inline-block;
+    position: absolute;
+    bottom: 32px;
+    right: 40px;
+    left: auto !important;
 
+}
 
 .textSlide .swiper-wrapper {
     width: 1344px;
