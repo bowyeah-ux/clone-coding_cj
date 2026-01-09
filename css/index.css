@@ -260,8 +260,12 @@ header {
     
 }
 .imgbox {
-    width: 90px !important;
-    height: 756px !important;
+    width: 1344px; /* 이미지는 항상 원본 크기 유지 */
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
 }
 .imgbox img {
     width: 100% !important;
@@ -305,6 +309,7 @@ header {
     width: 100%;
     height: 100%;
     z-index: 1;
+    transform: translate3d(-100px, 0, 0) !important;
 
     display: flex;
     box-sizing: content-box;
@@ -321,10 +326,11 @@ header {
     flex-shrink: 0;
     opacity: 0.5;
     filter: grayscale(100%);
-    
-    width: 90px !important;
+    overflow: hidden;
+   width: 90px !important; /* 메인 슬라이드 크기 */
+    margin-right: 30px; /* 간격을 0으로 해서 계산 오차 줄이기 */
     position: relative;
-    transition: all 0.5s ease;
+    transition: width 0.6s cubic-bezier(0.6, 0, 0.4, 1);
   
 }
 /* -- */
@@ -339,13 +345,13 @@ header {
     width: 100%;
     object-fit: cover;
 }
-.swiper-slide img {
+.mainslide .swiper-slide img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+    /* left: 50%;
+    transform: translateX(-50%); */
 }
 
 
@@ -524,7 +530,7 @@ header {
 
 .card-text a:hover img,
 .news-title a:hover img {
-    transform: translateX(15px);
+    transform: scale(1.1);
     transition: all .3s;
 }
 

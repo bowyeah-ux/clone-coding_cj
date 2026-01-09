@@ -45,6 +45,7 @@
     integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
   <script src="js/main.js" defer></script>
   <link rel="stylesheet" href="css/index.css">
+  <link rel="icon" href="favicon.ico">
 </head>
 
 <body>
@@ -597,14 +598,25 @@
         },
         autoplay: true,
         delay: 3000,
+        loop: true,
+        loopedSlides: 7,
         slidesPerView: "auto",
         spaceBetween: 20,
         centeredSlide: true,
-        loop: true,
-        loopAdditionalSlides: 3,
+
         observer: true,
         observeParents: true,
+        updateOnWindowResize: true,
+        on: {
+        slideChangeTransitionStart: function() {
+            this.update(); 
+        },
+        resize: function() {
+            this.update();
+        }
+    }
       });
+      
     </script>
 
     <script>

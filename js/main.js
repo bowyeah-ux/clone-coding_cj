@@ -27,6 +27,24 @@ $(function(){
     textSwiper.controller.control = imgSwiper
 
 
+    $(document).ready(function() {
+    // 1. 슬라이드들을 순서대로 가져와서 다시 정렬
+    var slides = $('.mainslide .swiper-slide').get();
+    slides.sort(function(a, b) {
+        // 클래스명(first, second...)이나 data-index 기준으로 정렬 로직 추가 가능
+        return $(a).index() - $(b).index(); 
+    });
+    $('.mainslide .swiper-wrapper').append(slides);
+
+    // 2. 그 후 Swiper 초기화
+    var mainSwiper = new Swiper('.mainslide', {
+
+        
+        // 옵션 설정
+    });
+});
+
+
 
 
 })
